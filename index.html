@@ -1,42 +1,1697 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of Nikhil Gour — B.Tech Computer Science and Engineering student, web developer in progress, and independent music artist Gour07.">
 <title>Nikhil Gour | Portfolio</title>
+
+<!-- Fonts: Display serif for headings, clean sans for body, mono for labels -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,600;1,700&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 <style>
-:root{--bg:#0b1020;--panel:#121a30;--text:#edf2ff;--muted:#aab5ce;--accent:#72e0c1;--line:#26324d}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#1b3150 0,transparent 34%),var(--bg);color:var(--text);font-family:Segoe UI,Arial,sans-serif;line-height:1.6}
-.wrap{width:min(1080px,90%);margin:auto}header{position:sticky;top:0;background:#0b1020ee;border-bottom:1px solid var(--line);z-index:2}
-nav{height:65px;display:flex;align-items:center;justify-content:space-between}nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:14px}
-.brand{font-weight:800;color:var(--text);font-size:19px}.brand span,h1 span{color:var(--accent)}
-.hero{min-height:78vh;display:grid;grid-template-columns:1.4fr .6fr;gap:40px;align-items:center;padding:65px 0}
-.eyebrow,.meta{color:var(--accent);font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
-h1{font-size:clamp(42px,7vw,76px);line-height:1.05;margin:14px 0}h2{font-size:30px;margin:0 0 20px}
-p{color:var(--muted)}.hero p{font-size:18px;max-width:650px}
-.profile-photo{width:min(100%,300px);aspect-ratio:1/1;object-fit:cover;object-position:center 28%;border-radius:50%;border:4px solid var(--accent);box-shadow:0 18px 55px #0008}
-.photo-wrap{display:flex;justify-content:center}.tag{display:inline-block;border:1px solid var(--line);padding:6px 11px;border-radius:25px;color:var(--muted);font-size:13px;margin:4px}
-.btn{display:inline-block;background:var(--accent);color:#07131a;padding:10px 16px;border-radius:8px;font-weight:700;text-decoration:none;margin:18px 8px 0 0}
-section{padding:55px 0;border-top:1px solid var(--line)}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
-.card{background:var(--panel);border:1px solid var(--line);padding:20px;border-radius:14px}.card h3{margin:0 0 7px}
-.skills{display:flex;flex-wrap:wrap;gap:9px}.skills span{background:var(--panel);border:1px solid var(--line);padding:8px 12px;border-radius:8px;color:var(--muted)}
-.contact a{display:inline-block;color:var(--accent);margin:5px 18px 5px 0}footer{text-align:center;padding:25px;color:var(--muted);font-size:13px}
-@media(max-width:700px){.hero{grid-template-columns:1fr;text-align:center;padding:50px 0}.photo-wrap{grid-row:1}.profile-photo{width:210px}.grid{grid-template-columns:1fr}nav a{margin-left:9px;font-size:12px}}
-</style></head><body>
-<header><nav class="wrap"><a class="brand" href="#home">NIKHIL<span>.</span></a><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#music">Music</a><a href="#contact">Contact</a></div></nav></header>
-<main><div class="wrap hero" id="home"><div><div class="eyebrow">Student · Developer · Music Artist</div>
-<h1>Hi, I'm<br><span>Nikhil Gour.</span></h1><p>I'm a second-year B.Tech Computer Science and Engineering student, currently in my 3rd semester. I enjoy learning technology, building projects and creating music.</p>
-<span class="tag">B.Tech CSE</span><span class="tag">2nd Year</span><span class="tag">3rd Semester</span><span class="tag">Gwalior, MP</span><br>
-<a class="btn" href="#projects">Explore my work</a><a class="btn" href="#contact">Contact me</a></div>
-<div class="photo-wrap"><img class="profile-photo" src="assets/profile-photo.png" alt="Nikhil Gour profile photo"></div></div>
-<section id="about"><div class="wrap"><h2>About Me</h2><p>I'm pursuing B.Tech in Computer Science and Engineering at Shri Ram College of Engineering and Management, Bamor. I'm developing my programming and web development skills while exploring AI-powered ideas and practical projects.</p>
-<div class="card"><div class="meta">EDUCATION</div><h3>B.Tech — Computer Science &amp; Engineering</h3><p>Shri Ram College of Engineering and Management, Bamor · Second Year · Third Semester</p></div></div></section>
-<section id="skills"><div class="wrap"><h2>Skills &amp; Interests</h2><div class="skills"><span>HTML</span><span>CSS</span><span>JavaScript (Learning)</span><span>Python (Learning)</span><span>C++ (Learning)</span><span>AI &amp; Technology</span><span>Problem Solving</span><span>Creative Writing</span></div></div></section>
-<section id="projects"><div class="wrap"><h2>Projects</h2><div class="grid">
-<div class="card"><div class="meta">AI / PERSONAL PROJECT</div><h3>Jarvis — AI Assistant</h3><p>An experimental AI assistant website exploring conversational AI and a simple web interface.</p></div>
-<div class="card"><div class="meta">WEB DEVELOPMENT</div><h3>MG Furniture Website</h3><p>A furniture website concept with categories such as sofas, bedroom furniture and TV units.</p></div>
-</div></div></section>
-<section id="music"><div class="wrap"><h2>Music &amp; Creative Work</h2><p>My artist name is <strong>Gour</strong>. I write original Hindi, Hinglish and Punjabi-inspired lyrics and explore Sad Melodic Hip-Hop, Rap and Boom Bap.</p><div class="grid">
-<div class="card"><h3>Songwriting</h3><p>Creating original lyrics, hooks, shayari and melodic ideas.</p></div>
-<div class="card"><h3>Music Production</h3><p>Experimenting with beats, vocals and arrangements using BandLab.</p></div>
-<div class="card"><h3>Music Projects</h3><p>Selected works include “Sad” and “Pal Do Pal”.</p></div>
-</div></div></section>
-<section id="contact"><div class="wrap"><h2>Let's Connect</h2><p>Add your real contact links here before publishing.</p><div class="contact"><a href="mailto:your.email@example.com">Email</a><a href="https://www.linkedin.com/">LinkedIn</a><a href="https://github.com/">GitHub</a></div></div></section>
-</main><footer>© 2026 Nikhil Gour · Student Portfolio</footer></body></html>
+  :root{
+    --bg:#050403;
+    --bg-2:#0a0806;
+    --panel:#0e0b07;
+    --panel-2:#141009;
+    --text:#f7f1e3;
+    --muted:#a99b7e;
+    --gold:#e8b84b;
+    --gold-2:#f6d98a;
+    --gold-3:#b8862b;
+    --gold-glow:rgba(232,184,75,.45);
+    --line:rgba(232,184,75,.16);
+    --line-strong:rgba(232,184,75,.55);
+    --shadow:0 34px 90px rgba(0,0,0,.72);
+    --radius:22px;
+    --ease:cubic-bezier(.22,1,.36,1);
+    --ease-spring:cubic-bezier(.34,1.56,.64,1);
+
+    --font-display:'Playfair Display', Georgia, serif;
+    --font-brand:'Cinzel', 'Playfair Display', serif;
+    --font-body:'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --font-mono:'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+
+  body{
+    margin:0;
+    min-height:100vh;
+    overflow-x:hidden;
+    background:
+      radial-gradient(1000px 700px at 85% -10%, rgba(232,184,75,.16), transparent 60%),
+      radial-gradient(900px 600px at -10% 25%, rgba(184,134,43,.12), transparent 55%),
+      radial-gradient(800px 600px at 50% 115%, rgba(232,184,75,.08), transparent 60%),
+      linear-gradient(180deg, #050403 0%, #0a0705 50%, #050403 100%);
+    color:var(--text);
+    font-family:var(--font-body);
+    font-weight:400;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+    perspective:1600px;
+    overflow-wrap:break-word;
+  }
+
+  body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    z-index:0;
+    pointer-events:none;
+    background:
+      radial-gradient(circle at 25% 30%, rgba(232,184,75,.07), transparent 38%),
+      radial-gradient(circle at 75% 70%, rgba(184,134,43,.06), transparent 40%);
+    animation:bgDrift 20s ease-in-out infinite alternate;
+  }
+  @keyframes bgDrift{
+    0%{transform:translate3d(0,0,0) scale(1)}
+    100%{transform:translate3d(-40px,30px,0) scale(1.12)}
+  }
+
+  body::after{
+    content:"";
+    position:fixed;
+    inset:0;
+    z-index:0;
+    pointer-events:none;
+    opacity:.6;
+    background-image:
+      radial-gradient(2px 2px at 12% 22%, rgba(232,184,75,.9), transparent),
+      radial-gradient(2px 2px at 82% 18%, rgba(246,217,138,.8), transparent),
+      radial-gradient(1.5px 1.5px at 45% 75%, rgba(232,184,75,.7), transparent),
+      radial-gradient(2px 2px at 68% 55%, rgba(184,134,43,.8), transparent),
+      radial-gradient(1.5px 1.5px at 25% 85%, rgba(246,217,138,.7), transparent),
+      radial-gradient(2px 2px at 92% 72%, rgba(232,184,75,.8), transparent),
+      radial-gradient(1.5px 1.5px at 55% 12%, rgba(184,134,43,.6), transparent);
+    background-size:100% 100%;
+    animation:particleFloat 16s ease-in-out infinite alternate;
+  }
+  @keyframes particleFloat{
+    0%{transform:translateY(0) scale(1);opacity:.45}
+    100%{transform:translateY(-30px) scale(1.06);opacity:.8}
+  }
+
+  body.locked{overflow:hidden;height:100vh}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  .wrap{width:min(1160px,90%);margin:auto;position:relative;z-index:2}
+
+  /* ================= UNLOCK GATE ================= */
+  .gate{
+    position:fixed;
+    inset:0;
+    z-index:100;
+    height:100vh;
+    height:100dvh;
+    display:grid;
+    place-items:center;
+    padding:24px;
+    background:
+      radial-gradient(circle at 50% 20%, rgba(232,184,75,.20), transparent 45%),
+      radial-gradient(circle at 80% 80%, rgba(184,134,43,.16), transparent 45%),
+      linear-gradient(180deg, #050403, #0c0906);
+    touch-action:none;
+    user-select:none;
+    -webkit-user-select:none;
+    will-change:transform;
+    transition:transform .65s var(--ease);
+    perspective:1400px;
+  }
+
+  .gate.dragging{transition:none}
+  .gate.leaving{pointer-events:none}
+
+  .gate-inner{
+    text-align:center;
+    max-width:460px;
+    width:100%;
+    animation:gateIn 1.1s var(--ease) both;
+    transform-style:preserve-3d;
+  }
+  @keyframes gateIn{
+    from{opacity:0;transform:translateY(30px) rotateX(12deg) scale(.94)}
+    to{opacity:1;transform:none}
+  }
+
+  .gate-avatar{
+    width:116px;
+    height:116px;
+    margin:0 auto 22px;
+    border-radius:50%;
+    padding:5px;
+    background:linear-gradient(135deg, var(--gold-2), var(--gold), var(--gold-3));
+    box-shadow:
+      0 0 0 1px rgba(232,184,75,.5),
+      0 0 44px rgba(232,184,75,.45),
+      0 0 110px rgba(184,134,43,.28);
+    animation:avatarFloat 4.5s ease-in-out infinite;
+    transform-style:preserve-3d;
+  }
+  @keyframes avatarFloat{
+    0%,100%{transform:translateY(0) rotateY(0deg)}
+    50%{transform:translateY(-10px) rotateY(8deg)}
+  }
+
+  .gate-avatar img{
+    width:100%;
+    height:100%;
+    border-radius:50%;
+    object-fit:cover;
+    object-position:50% 28%;
+    background:#0e0b07;
+  }
+
+  .gate-avatar.noimg{
+    display:grid;
+    place-items:center;
+    font-family:var(--font-brand);
+    font-weight:900;
+    font-size:30px;
+    color:#1a1206;
+    background:linear-gradient(135deg, var(--gold-2), var(--gold-3));
+  }
+  .gate-avatar.noimg::after{content:"NG"}
+
+  .gate-kicker{
+    margin:0;
+    color:var(--gold);
+    font-family:var(--font-mono);
+    font-size:11px;
+    font-weight:600;
+    letter-spacing:5px;
+    text-transform:uppercase;
+  }
+
+  .gate-title{
+    margin:12px 0 8px;
+    font-family:var(--font-brand);
+    font-size:clamp(34px,7vw,52px);
+    line-height:1.02;
+    letter-spacing:1px;
+    font-weight:900;
+    background:linear-gradient(135deg,#fff8e7 10%, var(--gold-2) 45%, var(--gold) 75%, var(--gold-3));
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    text-shadow:0 0 60px rgba(232,184,75,.25);
+  }
+
+  .gate-sub{
+    margin:0;
+    color:var(--muted);
+    font-family:var(--font-body);
+    font-size:14px;
+    letter-spacing:.3px;
+  }
+
+  .gate-swipe{
+    margin-top:36px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:8px;
+  }
+
+  .chev-wrap{display:flex;flex-direction:column;align-items:center}
+
+  .chev{
+    width:15px;
+    height:15px;
+    border-left:2px solid var(--gold);
+    border-top:2px solid var(--gold);
+    transform:rotate(45deg);
+    animation:chevUp 1.6s ease-in-out infinite;
+    opacity:.25;
+    filter:drop-shadow(0 0 6px rgba(232,184,75,.5));
+  }
+  .chev:nth-child(2){margin-top:-6px;animation-delay:.18s}
+
+  @keyframes chevUp{
+    0%,100%{transform:rotate(45deg) translate(0,0);opacity:.2}
+    50%{transform:rotate(45deg) translate(2px,-3px);opacity:1}
+  }
+
+  .gate-hint{
+    margin:0;
+    color:var(--muted);
+    font-family:var(--font-mono);
+    font-size:10.5px;
+    letter-spacing:3px;
+    text-transform:uppercase;
+  }
+
+  .gate-btn{
+    margin-top:24px;
+    padding:12px 24px;
+    border-radius:999px;
+    border:1px solid var(--line);
+    background:rgba(232,184,75,.05);
+    color:var(--muted);
+    font-family:var(--font-mono);
+    font-size:11.5px;
+    font-weight:600;
+    letter-spacing:1.5px;
+    cursor:pointer;
+    transition:all .3s var(--ease);
+    backdrop-filter:blur(10px);
+    text-transform:uppercase;
+  }
+  .gate-btn:hover{
+    border-color:var(--gold);
+    color:var(--gold-2);
+    box-shadow:0 0 30px rgba(232,184,75,.30), inset 0 0 20px rgba(232,184,75,.06);
+    transform:translateY(-3px) scale(1.03);
+  }
+
+  /* ================= SITE ================= */
+  .site{position:relative;z-index:1}
+
+  /* HEADER */
+  .site-header{
+    position:sticky;
+    top:0;
+    z-index:20;
+    background:rgba(5,4,3,.75);
+    backdrop-filter:blur(20px) saturate(140%);
+    border-bottom:1px solid var(--line);
+  }
+
+  .nav-inner{
+    min-height:72px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:18px;
+  }
+
+  .logo{
+    display:inline-flex;
+    align-items:center;
+    gap:11px;
+    font-family:var(--font-brand);
+    font-weight:800;
+    font-size:19px;
+    letter-spacing:1.2px;
+  }
+
+  .logo-mark{
+    width:38px;
+    height:38px;
+    display:grid;
+    place-items:center;
+    border-radius:12px;
+    background:linear-gradient(135deg, rgba(232,184,75,.25), rgba(184,134,43,.08));
+    border:1px solid rgba(232,184,75,.5);
+    color:var(--gold-2);
+    font-family:var(--font-brand);
+    font-size:14px;
+    font-weight:900;
+    box-shadow:0 0 26px rgba(232,184,75,.22), inset 0 0 16px rgba(232,184,75,.08);
+    transition:transform .3s var(--ease), box-shadow .3s ease;
+  }
+  .logo:hover .logo-mark{
+    transform:rotateY(180deg) scale(1.08);
+    box-shadow:0 0 40px rgba(232,184,75,.4), inset 0 0 22px rgba(232,184,75,.15);
+  }
+
+  .logo span.dot{color:var(--gold)}
+
+  .nav-links{
+    display:flex;
+    align-items:center;
+    gap:26px;
+    color:var(--muted);
+    font-family:var(--font-body);
+    font-size:13.5px;
+    font-weight:500;
+    letter-spacing:.3px;
+  }
+
+  .nav-links a{transition:color .25s ease;position:relative;padding-bottom:2px}
+  .nav-links a::after{
+    content:"";
+    position:absolute;
+    left:0;bottom:-6px;
+    width:0;height:2px;
+    border-radius:2px;
+    background:linear-gradient(90deg,var(--gold-2),var(--gold-3));
+    transition:width .35s var(--ease);
+    box-shadow:0 0 10px rgba(232,184,75,.5);
+  }
+  .nav-links a:hover{color:var(--gold-2)}
+  .nav-links a:hover::after{width:100%}
+
+  .nav-cta{
+    padding:12px 22px;
+    border-radius:999px;
+    background:linear-gradient(135deg, var(--gold-2), var(--gold), var(--gold-3));
+    color:#1a1206;
+    font-family:var(--font-body);
+    font-size:12px;
+    font-weight:800;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    transition:transform .3s var(--ease), box-shadow .3s ease;
+    box-shadow:0 10px 30px rgba(232,184,75,.30);
+  }
+  .nav-cta:hover{
+    transform:translateY(-3px) scale(1.04);
+    box-shadow:0 16px 44px rgba(232,184,75,.45);
+  }
+
+  /* ================= HERO ================= */
+  .hero{
+    min-height:calc(100vh - 73px);
+    padding:72px 0 64px;
+    display:grid;
+    align-items:center;
+    position:relative;
+  }
+
+  .hero-grid{
+    display:grid;
+    grid-template-columns:1.15fr .85fr;
+    gap:52px;
+    align-items:center;
+  }
+
+  .eyebrow{
+    margin:0;
+    color:var(--gold);
+    font-family:var(--font-mono);
+    font-size:11.5px;
+    font-weight:600;
+    letter-spacing:3px;
+    text-transform:uppercase;
+  }
+
+  h1{
+    margin:16px 0 20px;
+    font-family:var(--font-display);
+    font-size:clamp(46px,7vw,84px);
+    line-height:.98;
+    letter-spacing:-1.5px;
+    font-weight:800;
+  }
+
+  h1 span{
+    background:linear-gradient(135deg, var(--gold-2) 0%, #fff3cf 35%, var(--gold) 65%, var(--gold-3));
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    text-shadow:0 0 70px rgba(232,184,75,.30);
+  }
+
+  .hero-lead{
+    margin:0;
+    max-width:600px;
+    color:var(--muted);
+    font-family:var(--font-body);
+    font-size:17px;
+    font-weight:300;
+    line-height:1.75;
+  }
+
+  .tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:9px;
+    margin-top:26px;
+  }
+
+  .tag{
+    padding:8px 15px;
+    border-radius:999px;
+    border:1px solid var(--line);
+    background:rgba(232,184,75,.04);
+    color:var(--muted);
+    font-family:var(--font-mono);
+    font-size:11.5px;
+    letter-spacing:.4px;
+    backdrop-filter:blur(8px);
+    transition:all .3s var(--ease);
+  }
+  .tag:hover{
+    border-color:var(--line-strong);
+    color:var(--text);
+    transform:translateY(-3px);
+    box-shadow:0 8px 24px rgba(232,184,75,.14);
+  }
+
+  .tag.accent{
+    color:var(--gold-2);
+    border-color:rgba(232,184,75,.5);
+    box-shadow:0 0 22px rgba(232,184,75,.16);
+    background:rgba(232,184,75,.08);
+  }
+
+  .actions{
+    display:flex;
+    gap:13px;
+    flex-wrap:wrap;
+    margin-top:32px;
+  }
+
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:14px 24px;
+    border-radius:13px;
+    background:linear-gradient(135deg, var(--gold-2), var(--gold), var(--gold-3));
+    color:#1a1206;
+    font-family:var(--font-body);
+    font-weight:800;
+    font-size:13.5px;
+    letter-spacing:.5px;
+    transition:transform .3s var(--ease), box-shadow .3s ease;
+    box-shadow:0 12px 34px rgba(232,184,75,.30);
+    position:relative;
+    overflow:hidden;
+  }
+  .btn::before{
+    content:"";
+    position:absolute;
+    top:0;left:-100%;
+    width:60%;height:100%;
+    background:linear-gradient(90deg, transparent, rgba(255,255,255,.45), transparent);
+    transition:left .6s var(--ease);
+  }
+  .btn:hover::before{left:140%}
+  .btn:hover{
+    transform:translateY(-4px) scale(1.02);
+    box-shadow:0 18px 46px rgba(232,184,75,.45);
+  }
+
+  .btn.ghost{
+    background:rgba(232,184,75,.05);
+    color:var(--text);
+    border:1px solid var(--line);
+    box-shadow:none;
+    backdrop-filter:blur(8px);
+  }
+  .btn.ghost:hover{
+    border-color:var(--gold);
+    color:var(--gold-2);
+    box-shadow:0 0 30px rgba(232,184,75,.20);
+  }
+
+  /* ================= HERO PHOTO 3D ================= */
+  .hero-visual{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    perspective:1300px;
+  }
+
+  .avatar-stage{
+    position:relative;
+    width:min(390px, 78vw);
+    aspect-ratio:1 / 1;
+    display:grid;
+    place-items:center;
+    transform-style:preserve-3d;
+    will-change:transform;
+    animation:stageFloat 6s ease-in-out infinite;
+  }
+  @keyframes stageFloat{
+    0%,100%{transform:translateY(0)}
+    50%{transform:translateY(-10px)}
+  }
+
+  .avatar-halo{
+    position:absolute;
+    inset:-12%;
+    border-radius:50%;
+    background:radial-gradient(circle, rgba(232,184,75,.32) 0%, rgba(184,134,43,.16) 45%, transparent 70%);
+    pointer-events:none;
+    transform:translateZ(-50px);
+    filter:blur(10px);
+    animation:haloSpin 14s linear infinite;
+  }
+  @keyframes haloSpin{
+    to{transform:translateZ(-50px) rotate(360deg)}
+  }
+
+  .orbit{
+    position:absolute;
+    inset:-6%;
+    border-radius:50%;
+    border:1px solid rgba(232,184,75,.28);
+    transform:translateZ(-20px) rotateX(72deg);
+    animation:orbitSpin 10s linear infinite;
+    pointer-events:none;
+  }
+  .orbit::before{
+    content:"";
+    position:absolute;
+    top:-4px;left:50%;
+    width:8px;height:8px;
+    border-radius:50%;
+    background:var(--gold-2);
+    box-shadow:0 0 16px var(--gold);
+    transform:translateX(-50%);
+  }
+  .orbit:nth-child(2){
+    inset:-14%;
+    transform:translateZ(-40px) rotateX(72deg) rotateY(30deg);
+    animation-duration:15s;
+    animation-direction:reverse;
+    border-color:rgba(184,134,43,.22);
+  }
+  @keyframes orbitSpin{
+    to{transform:translateZ(-20px) rotateX(72deg) rotateZ(360deg)}
+  }
+
+  .avatar-ring{
+    position:relative;
+    z-index:2;
+    width:100%;
+    height:100%;
+    padding:8px;
+    border-radius:50%;
+    background:linear-gradient(135deg, rgba(246,217,138,.95), rgba(232,184,75,.35) 50%, rgba(184,134,43,.8));
+    box-shadow:
+      0 0 0 1px rgba(232,184,75,.5),
+      0 0 44px rgba(232,184,75,.42),
+      0 0 110px rgba(184,134,43,.20),
+      0 44px 100px rgba(0,0,0,.65);
+    animation:haloPulse 4.5s ease-in-out infinite;
+    transform:translateZ(35px);
+  }
+
+  @keyframes haloPulse{
+    0%,100%{
+      box-shadow:
+        0 0 0 1px rgba(232,184,75,.42),
+        0 0 34px rgba(232,184,75,.30),
+        0 0 90px rgba(232,184,75,.14),
+        0 44px 100px rgba(0,0,0,.65);
+    }
+    50%{
+      box-shadow:
+        0 0 0 1px rgba(232,184,75,.70),
+        0 0 52px rgba(232,184,75,.50),
+        0 0 130px rgba(232,184,75,.26),
+        0 44px 100px rgba(0,0,0,.65);
+    }
+  }
+
+  .avatar-inner{
+    width:100%;
+    height:100%;
+    border-radius:50%;
+    overflow:hidden;
+    background:var(--panel-2);
+    border:3px solid #050403;
+    position:relative;
+  }
+
+  .profile-photo{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position:50% 26%;
+    transition:transform .7s var(--ease);
+  }
+  .avatar-stage:hover .profile-photo{transform:scale(1.08)}
+
+  .avatar-fallback{
+    display:none;
+    width:100%;
+    height:100%;
+    place-items:center;
+    background:linear-gradient(145deg, #1a1206, #0a0806);
+    color:var(--gold-2);
+    font-family:var(--font-brand);
+    font-size:clamp(54px, 9vw, 84px);
+    font-weight:900;
+    letter-spacing:-1px;
+  }
+
+  .avatar-stage.no-photo .profile-photo{display:none}
+  .avatar-stage.no-photo .avatar-fallback{display:grid}
+
+  .avatar-caption{
+    position:absolute;
+    bottom:-44px;
+    left:50%;
+    transform:translateX(-50%) translateZ(60px);
+    white-space:nowrap;
+    display:inline-flex;
+    align-items:center;
+    gap:9px;
+    padding:9px 18px;
+    border-radius:999px;
+    border:1px solid var(--line);
+    background:rgba(10,8,6,.92);
+    color:var(--muted);
+    font-family:var(--font-mono);
+    font-size:11.5px;
+    backdrop-filter:blur(14px);
+    box-shadow:0 14px 38px rgba(0,0,0,.45), 0 0 24px rgba(232,184,75,.10);
+  }
+
+  .avatar-caption strong{
+    color:var(--gold-2);
+    font-family:var(--font-body);
+    font-weight:700;
+    letter-spacing:.2px;
+  }
+
+  .status-dot{
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    background:var(--gold);
+    box-shadow:0 0 0 4px rgba(232,184,75,.16);
+    animation:dotPulse 2s ease-in-out infinite;
+  }
+  @keyframes dotPulse{
+    0%,100%{box-shadow:0 0 0 4px rgba(232,184,75,.16)}
+    50%{box-shadow:0 0 0 9px rgba(232,184,75,.05)}
+  }
+
+  /* ================= SECTIONS ================= */
+  section{
+    padding:92px 0;
+    border-top:1px solid var(--line);
+    scroll-margin-top:72px;
+    position:relative;
+  }
+
+  section::before{
+    content:"";
+    position:absolute;
+    top:0;left:50%;
+    transform:translateX(-50%);
+    width:min(600px,70%);
+    height:1px;
+    background:linear-gradient(90deg, transparent, rgba(232,184,75,.45), transparent);
+  }
+
+  .kicker{
+    margin:0 0 9px;
+    color:var(--gold);
+    font-family:var(--font-mono);
+    font-size:11px;
+    font-weight:600;
+    letter-spacing:3px;
+    text-transform:uppercase;
+  }
+
+  h2{
+    margin:0 0 13px;
+    font-family:var(--font-display);
+    font-size:clamp(30px,4.4vw,44px);
+    line-height:1.08;
+    letter-spacing:-.8px;
+    font-weight:800;
+  }
+
+  h2 em{
+    font-style:italic;
+    background:linear-gradient(135deg, var(--gold-2), var(--gold-3));
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+  }
+
+  .sub{
+    margin:0 0 34px;
+    max-width:680px;
+    color:var(--muted);
+    font-family:var(--font-body);
+    font-size:15.5px;
+    font-weight:300;
+  }
+
+  .about-text{
+    margin:0 0 34px;
+    max-width:780px;
+    color:var(--muted);
+    font-family:var(--font-body);
+    font-size:16.5px;
+    font-weight:300;
+    line-height:1.8;
+  }
+
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:22px;
+  }
+
+  /* 3D Glass Gold Card */
+  .card{
+    position:relative;
+    padding:28px;
+    border-radius:var(--radius);
+    border:1px solid var(--line);
+    background:linear-gradient(155deg, rgba(20,16,9,.88), rgba(8,6,4,.94));
+    box-shadow:0 18px 50px rgba(0,0,0,.35);
+    transition:transform .4s var(--ease), border-color .4s ease, box-shadow .4s ease;
+    transform-style:preserve-3d;
+    backdrop-filter:blur(16px);
+    overflow:hidden;
+  }
+
+  .card::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    border-radius:var(--radius);
+    background:radial-gradient(600px circle at var(--mx,50%) var(--my,50%), rgba(232,184,75,.14), transparent 45%);
+    opacity:0;
+    transition:opacity .4s ease;
+    pointer-events:none;
+  }
+  .card:hover::before{opacity:1}
+
+  .card::after{
+    content:"";
+    position:absolute;
+    top:0;left:0;right:0;
+    height:2px;
+    background:linear-gradient(90deg, transparent, var(--gold), transparent);
+    opacity:0;
+    transition:opacity .4s ease;
+  }
+  .card:hover::after{opacity:1}
+
+  .card:hover{
+    transform:translateY(-8px) rotateX(4deg) rotateY(-4deg);
+    border-color:var(--line-strong);
+    box-shadow:0 30px 70px rgba(0,0,0,.5), 0 0 50px rgba(232,184,75,.14);
+  }
+
+  .card h3{
+    margin:0 0 9px;
+    font-family:var(--font-display);
+    font-size:20px;
+    font-weight:700;
+    letter-spacing:-.2px;
+  }
+
+  .card p{
+    margin:7px 0 0;
+    color:var(--muted);
+    font-family:var(--font-body);
+    font-size:14.5px;
+    font-weight:300;
+    line-height:1.7;
+  }
+
+  .meta{
+    margin-bottom:6px;
+    color:var(--gold);
+    font-family:var(--font-mono);
+    font-size:10.5px;
+    font-weight:600;
+    letter-spacing:2px;
+    text-transform:uppercase;
+  }
+
+  /* Education / Info list */
+  .info-list{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:20px;
+  }
+
+  .info-item{
+    padding:24px;
+    border-radius:17px;
+    border:1px solid var(--line);
+    background:rgba(14,11,7,.82);
+    backdrop-filter:blur(14px);
+    transition:transform .35s var(--ease), border-color .35s ease, box-shadow .35s ease;
+    position:relative;
+    overflow:hidden;
+  }
+  .info-item::before{
+    content:"";
+    position:absolute;
+    left:0;top:0;bottom:0;
+    width:3px;
+    background:linear-gradient(180deg, var(--gold-2), var(--gold-3));
+    opacity:.7;
+    transition:opacity .35s ease;
+  }
+  .info-item:hover{
+    transform:translateY(-5px);
+    border-color:var(--line-strong);
+    box-shadow:0 20px 50px rgba(0,0,0,.4), 0 0 34px rgba(232,184,75,.12);
+  }
+  .info-item:hover::before{opacity:1}
+
+  .info-item small{
+    display:block;
+    margin-bottom:5px;
+    color:var(--gold);
+    font-family:var(--font-mono);
+    font-size:10px;
+    font-weight:600;
+    letter-spacing:2px;
+    text-transform:uppercase;
+  }
+
+  .info-item strong{
+    display:block;
+    font-family:var(--font-body);
+    font-size:16px;
+    font-weight:600;
+    letter-spacing:.1px;
+  }
+  .info-item span{
+    display:block;
+    margin-top:3px;
+    color:var(--muted);
+    font-family:var(--font-body);
+    font-size:13.5px;
+    font-weight:300;
+  }
+
+  /* Skills */
+  .skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:11px;
+  }
+
+  .skills span{
+    padding:11px 17px;
+    border-radius:13px;
+    border:1px solid var(--line);
+    background:rgba(14,11,7,.78);
+    color:var(--muted);
+    font-family:var(--font-mono);
+    font-size:12.5px;
+    letter-spacing:.3px;
+    backdrop-filter:blur(10px);
+    transition:all .32s var(--ease);
+    cursor:default;
+    position:relative;
+  }
+
+  .skills span:hover{
+    border-color:var(--line-strong);
+    color:var(--gold-2);
+    transform:translateY(-4px) scale(1.05);
+    box-shadow:0 12px 32px rgba(232,184,75,.18), inset 0 0 20px rgba(232,184,75,.06);
+  }
+
+  /* Music Banner */
+  .artist-banner{
+    display:flex;
+    align-items:center;
+    gap:26px;
+    margin-bottom:22px;
+    padding:30px;
+    border-radius:26px;
+    border:1px solid rgba(232,184,75,.34);
+    background:
+      radial-gradient(circle at 0% 50%, rgba(232,184,75,.20), transparent 45%),
+      radial-gradient(circle at 100% 50%, rgba(184,134,43,.16), transparent 45%),
+      linear-gradient(150deg, rgba(20,16,9,.96), rgba(8,6,4,.96));
+    box-shadow:var(--shadow);
+    backdrop-filter:blur(18px);
+    transition:transform .4s var(--ease), box-shadow .4s ease;
+    position:relative;
+    overflow:hidden;
+  }
+  .artist-banner::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(120deg, transparent 30%, rgba(232,184,75,.08) 50%, transparent 70%);
+    animation:sheen 6s ease-in-out infinite;
+    pointer-events:none;
+  }
+  @keyframes sheen{
+    0%{transform:translateX(-100%)}
+    100%{transform:translateX(100%)}
+  }
+  .artist-banner:hover{
+    transform:translateY(-6px);
+    box-shadow:0 40px 100px rgba(0,0,0,.65), 0 0 60px rgba(232,184,75,.16);
+  }
+
+  .artist-logo{
+    width:96px;
+    height:96px;
+    flex:none;
+    border-radius:28px;
+    display:grid;
+    place-items:center;
+    background:linear-gradient(135deg, var(--gold-2), var(--gold), var(--gold-3));
+    color:#1a1206;
+    font-family:var(--font-brand);
+    font-size:20px;
+    font-weight:900;
+    letter-spacing:.5px;
+    box-shadow:0 0 40px rgba(232,184,75,.40);
+    animation:logoFloat 5.5s ease-in-out infinite;
+    transform-style:preserve-3d;
+  }
+  @keyframes logoFloat{
+    0%,100%{transform:translateY(0) rotateY(0deg) rotateZ(0deg)}
+    50%{transform:translateY(-8px) rotateY(12deg) rotateZ(3deg)}
+  }
+
+  .artist-banner h3{
+    margin:0 0 5px;
+    font-family:var(--font-display);
+    font-size:26px;
+    font-weight:800;
+    letter-spacing:-.3px;
+  }
+
+  .artist-banner p{
+    margin:0;
+    color:var(--muted);
+    font-family:var(--font-body);
+    font-size:14.5px;
+    font-weight:300;
+    line-height:1.7;
+  }
+
+  /* Spotify CTA inside music banner */
+  .spotify-btn{
+    display:inline-flex;
+    align-items:center;
+    gap:9px;
+    margin-top:14px;
+    padding:11px 20px;
+    border-radius:999px;
+    background:linear-gradient(135deg, #1db954, #169c46);
+    color:#fff;
+    font-family:var(--font-body);
+    font-size:13px;
+    font-weight:700;
+    letter-spacing:.3px;
+    transition:transform .3s var(--ease), box-shadow .3s ease;
+    box-shadow:0 10px 30px rgba(29,185,84,.32);
+  }
+  .spotify-btn:hover{
+    transform:translateY(-3px) scale(1.03);
+    box-shadow:0 16px 44px rgba(29,185,84,.45);
+  }
+  .spotify-btn svg{width:18px;height:18px;fill:currentColor;flex:none}
+
+  /* Contact */
+  .contact{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+  }
+
+  .contact a{
+    padding:15px 22px;
+    border-radius:13px;
+    border:1px solid var(--line);
+    background:rgba(14,11,7,.68);
+    color:var(--muted);
+    font-family:var(--font-body);
+    font-size:14px;
+    font-weight:600;
+    backdrop-filter:blur(10px);
+    transition:all .32s var(--ease);
+    position:relative;
+    overflow:hidden;
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+  }
+  .contact a::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(135deg, rgba(232,184,75,.10), transparent);
+    opacity:0;
+    transition:opacity .32s ease;
+  }
+  .contact a:hover::before{opacity:1}
+  .contact a:hover{
+    border-color:var(--gold);
+    color:var(--gold-2);
+    transform:translateY(-4px);
+    box-shadow:0 14px 40px rgba(232,184,75,.20);
+  }
+  .contact a svg{
+    width:18px;
+    height:18px;
+    flex:none;
+    fill:currentColor;
+    position:relative;
+    z-index:1;
+  }
+  .contact a span{position:relative;z-index:1}
+
+  .note{
+    margin-top:20px;
+    color:var(--muted);
+    font-family:var(--font-body);
+    font-size:13px;
+    font-weight:300;
+  }
+
+  /* Footer */
+  footer{
+    padding:38px 0;
+    border-top:1px solid var(--line);
+    color:var(--muted);
+    font-family:var(--font-mono);
+    font-size:12px;
+    letter-spacing:.6px;
+    text-align:center;
+    position:relative;
+    z-index:1;
+  }
+  footer span{color:var(--gold-2)}
+
+  /* Scroll Reveal */
+  .reveal{
+    opacity:0;
+    transform:translateY(26px) rotateX(6deg);
+    transition:opacity .8s ease, transform .8s var(--ease);
+  }
+
+  .reveal.in{
+    opacity:1;
+    transform:none;
+  }
+
+  /* ================= RESPONSIVE ================= */
+  @media (max-width: 920px){
+    .hero{
+      min-height:auto;
+      padding:42px 0 78px;
+    }
+
+    .hero-grid{
+      grid-template-columns:1fr;
+      gap:52px;
+    }
+
+    .hero-visual{order:-1}
+
+    .avatar-stage{
+      width:min(295px, 74vw);
+    }
+
+    .avatar-caption{bottom:-40px}
+  }
+
+  @media (max-width: 720px){
+    .nav-links{display:none}
+    .info-list{grid-template-columns:1fr}
+  }
+
+  @media (max-width: 620px){
+    .grid{grid-template-columns:1fr}
+    .artist-banner{flex-direction:column;text-align:center}
+    section{padding:72px 0}
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{
+      animation-duration:.001ms !important;
+      animation-iteration-count:1 !important;
+      transition-duration:.001ms !important;
+    }
+  }
+</style>
+</head>
+
+<body class="locked">
+
+<!-- ================= SWIPE UP UNLOCK GATE ================= -->
+<div class="gate" id="gate" role="dialog" aria-label="Unlock portfolio">
+  <div class="gate-inner">
+
+    <div class="gate-avatar">
+      <img
+        src="profile.png.png"
+        alt="Nikhil Gour"
+        draggable="false"
+        onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='profile.png.png';}else{this.parentElement.classList.add('noimg');this.remove();}"
+      >
+    </div>
+
+    <p class="gate-kicker">Portfolio</p>
+    <h1 class="gate-title">Nikhil Gour</h1>
+    <p class="gate-sub">B.Tech CSE Student · Developer · Artist Gour07</p>
+
+    <div class="gate-swipe" aria-hidden="true">
+      <div class="chev-wrap">
+        <span class="chev"></span>
+        <span class="chev"></span>
+      </div>
+      <p class="gate-hint">Swipe up to unlock</p>
+    </div>
+
+    <button class="gate-btn" id="gateBtn" type="button">Tap to enter</button>
+  </div>
+</div>
+
+<!-- ================= SITE ================= -->
+<div class="site" id="site" aria-hidden="true">
+
+  <header class="site-header">
+    <nav class="wrap nav-inner">
+      <a class="logo" href="#home">
+        <span class="logo-mark">NG</span>
+        <span>NIKHIL<span class="dot">.</span></span>
+      </a>
+
+      <div class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#music">Music</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <a class="nav-cta" href="#contact">Contact Me</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ================= HERO ================= -->
+    <div class="wrap hero" id="home">
+      <div class="hero-grid">
+
+        <div class="hero-copy">
+          <p class="eyebrow">Student · Developer in progress · Artist</p>
+
+          <h1>
+            Hi, I'm<br>
+            <span>Nikhil Gour.</span>
+          </h1>
+
+          <p class="hero-lead">
+            I am a Computer Science student interested in programming,
+            web development, artificial intelligence and creative technology.
+          </p>
+
+          <div class="tags">
+            <span class="tag">B.Tech CSE</span>
+            <span class="tag">Gwalior, Madhya Pradesh</span>
+            <span class="tag accent">Artist: Gour07</span>
+          </div>
+
+          <div class="actions">
+            <a class="btn" href="#projects">View Projects</a>
+            <a class="btn ghost" href="#contact">Get in touch</a>
+          </div>
+        </div>
+
+        <!-- PROFILE PHOTO (3D Circular + Gold Glow + Orbits) -->
+        <div class="hero-visual" id="heroVisual">
+          <div class="avatar-stage" id="avatarStage">
+            <div class="avatar-halo" aria-hidden="true"></div>
+            <div class="orbit" aria-hidden="true"></div>
+            <div class="orbit" aria-hidden="true"></div>
+
+            <div class="avatar-ring">
+              <div class="avatar-inner">
+                <img
+                  src="profile.png.png"
+                  alt="Nikhil Gour — Personal Profile Picture"
+                  class="profile-photo"
+                  draggable="false"
+                  onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='profile.png.png';}else{this.closest('.avatar-stage').classList.add('no-photo');this.remove();}"
+                >
+                <div class="avatar-fallback" aria-hidden="true">NG</div>
+              </div>
+            </div>
+
+            <div class="avatar-caption">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span><strong>Nikhil Gour</strong> · B.Tech CSE</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about">
+      <div class="wrap">
+        <div class="reveal">
+          <p class="kicker">About Me</p>
+          <h2>About <em>Me</em></h2>
+          <p class="about-text">
+            I am a Computer Science student interested in programming, web
+            development, artificial intelligence and creative technology.
+            I enjoy learning by building practical projects and improving
+            them step by step.
+          </p>
+        </div>
+
+        <div class="grid">
+          <div class="card reveal">
+            <div class="meta">Current Focus</div>
+            <h3>Learning by building</h3>
+            <p>
+              Developing programming fundamentals, exploring web development,
+              and experimenting with AI-based applications.
+            </p>
+          </div>
+
+          <div class="card reveal">
+            <div class="meta">Creative Side</div>
+            <h3>Independent Music Artist — Gour07</h3>
+            <p>
+              Writing Hindi, Hinglish and Punjabi-inspired lyrics with a focus
+              on sad melodic hip-hop, rap, boom bap and BandLab production.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION ================= -->
+    <section id="education">
+      <div class="wrap">
+        <div class="reveal">
+          <p class="kicker">Education</p>
+          <h2>Academic <em>Background</em></h2>
+          <p class="sub">
+            Currently pursuing Computer Science and Engineering with a focus on
+            programming and practical development.
+          </p>
+        </div>
+
+        <div class="info-list">
+          <div class="info-item reveal">
+            <small>Course</small>
+            <strong>B.Tech — Computer Science and Engineering</strong>
+            <span>Shri Ram College of Engineering and Management, Bamor</span>
+          </div>
+
+          <div class="info-item reveal">
+            <small>Location</small>
+            <strong>Gwalior, Madhya Pradesh</strong>
+            <span>India</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section id="skills">
+      <div class="wrap">
+        <div class="reveal">
+          <p class="kicker">Skills</p>
+          <h2>Skills &amp; <em>Interests</em></h2>
+          <p class="sub">
+            A growing toolkit — updated as I gain experience.
+          </p>
+        </div>
+
+        <div class="skills reveal">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript (Learning)</span>
+          <span>Python (Learning)</span>
+          <span>C++ (Learning)</span>
+          <span>AI &amp; Technology</span>
+          <span>Web Development</span>
+          <span>Problem Solving</span>
+          <span>Creative Writing</span>
+          <span>Music Production</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects">
+      <div class="wrap">
+        <div class="reveal">
+          <p class="kicker">Projects</p>
+          <h2>Selected <em>Projects</em></h2>
+          <p class="sub">Work and experiments I'm building as a student developer.</p>
+        </div>
+
+        <div class="grid">
+          <article class="card reveal">
+            <div class="meta">AI / Personal Project</div>
+            <h3>Jarvis AI Assistant</h3>
+            <p>
+              An experimental AI assistant website exploring conversational AI
+              and a simple web interface.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <div class="meta">Web Development</div>
+            <h3>MG Furniture Website</h3>
+            <p>
+              A furniture website concept with product categories such as sofas,
+              bedroom furniture and TV units.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MUSIC ================= -->
+    <section id="music">
+      <div class="wrap">
+        <div class="reveal">
+          <p class="kicker">Music Profile</p>
+          <h2>Independent <em>Music Artist</em></h2>
+          <p class="sub">
+            My creative side as an independent music artist.
+          </p>
+        </div>
+
+        <div class="artist-banner reveal">
+          <div class="artist-logo">GOUR07</div>
+          <div>
+            <div class="meta">Artist Name</div>
+            <h3>Gour07</h3>
+            <p>
+              Independent music artist — Sad Melodic Hip-Hop, Rap and Boom Bap.
+              I write in Hindi, Hinglish and Punjabi, and produce music using BandLab.
+            </p>
+            <a class="spotify-btn" href="https://open.spotify.com/artist/2hgc4hMB70gfvzYMQ0N1k3?si=RbdmRBU4SgybNYiLUCbA-A" target="_blank" rel="noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
+              <span>Listen on Spotify</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="grid">
+          <article class="card reveal">
+            <div class="meta">Genres &amp; Style</div>
+            <h3>Sad Melodic Hip-Hop · Rap · Boom Bap</h3>
+            <p>
+              Melodic vocals, rap flows, boom bap rhythms and contemporary
+              Indian-language songwriting.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <div class="meta">Songwriting &amp; Production</div>
+            <h3>Hindi · Hinglish · Punjabi</h3>
+            <p>
+              Lyrics, hooks, rhyme and flow, vocal ideas, melody concepts and
+              music production using BandLab.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <div class="meta">Music Projects</div>
+            <h3>“Sad” &amp; “Pal Do Pal”</h3>
+            <p>
+              “Sad” and “Pal Do Pal” are original music projects developed under
+              the artist name Gour07.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <div class="meta">Creative Toolkit</div>
+            <h3>Lyrics, flow &amp; melody</h3>
+            <p>
+              Hindi / Hinglish writing, Punjabi-inspired writing, songwriting,
+              melodic rap, vocal ideas and beat arrangement.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact">
+      <div class="wrap">
+        <div class="reveal">
+          <p class="kicker">Contact</p>
+          <h2>Let's <em>Connect</em></h2>
+          <p class="sub">
+            Have an idea, collaboration, or opportunity? Feel free to reach out.
+          </p>
+        </div>
+
+        <div class="contact reveal">
+          <a href="https://open.spotify.com/artist/2hgc4hMB70gfvzYMQ0N1k3?si=RbdmRBU4SgybNYiLUCbA-A" target="_blank" rel="noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
+            <span>Spotify — Gour07</span>
+          </a>
+
+          <a href="https://www.linkedin.com/in/nikhil-gour-9b8139381/" target="_blank" rel="noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            <span>LinkedIn — Nikhil Gour</span>
+          </a>
+
+          <a href="https://www.instagram.com/nikhil.gour.25?evlk=MTZjZ2YxZW94ZXQ4" target="_blank" rel="noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+            <span>Instagram — @nikhil.gour.25</span>
+          </a>
+        </div>
+
+        <p class="note reveal">
+          Keep your profile photo at <strong>profile.png.png</strong> in the same folder as this HTML file.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    © <span id="year"></span> Nikhil Gour · B.Tech CSE · Artist: <span>Gour07</span>
+  </footer>
+
+</div>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  /* ================= SWIPE-UP UNLOCK ================= */
+  (function () {
+    var gate = document.getElementById('gate');
+    var site = document.getElementById('site');
+    var btn  = document.getElementById('gateBtn');
+    if (!gate) return;
+
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var unlocked = false;
+    var dragging = false;
+    var startY = 0;
+    var dy = 0;
+    var raf = null;
+
+    function renderGate() {
+      raf = null;
+      gate.style.transform = 'translate3d(0,' + dy + 'px,0)';
+    }
+
+    function onDown(e) {
+      if (unlocked) return;
+      if (e.target.closest('button')) return;
+      if (typeof e.button === 'number' && e.button !== 0) return;
+
+      dragging = true;
+      startY = e.clientY;
+      dy = 0;
+      gate.classList.add('dragging');
+
+      try { e.preventDefault(); } catch (_) {}
+      try { gate.setPointerCapture(e.pointerId); } catch (_) {}
+    }
+
+    function onMove(e) {
+      if (!dragging || unlocked) return;
+      dy = Math.min(0, e.clientY - startY);
+      if (!raf) raf = requestAnimationFrame(renderGate);
+    }
+
+    function onUp(cancel) {
+      if (!dragging) return;
+      dragging = false;
+
+      if (raf) {
+        cancelAnimationFrame(raf);
+        raf = null;
+      }
+
+      gate.classList.remove('dragging');
+
+      if (cancel) {
+        gate.style.transform = 'translate3d(0,0,0)';
+        return;
+      }
+
+      var threshold = Math.min(130, window.innerHeight * 0.15);
+
+      if (dy <= -threshold) {
+        unlockSite();
+      } else {
+        gate.style.transform = 'translate3d(0,0,0)';
+      }
+    }
+
+    function unlockSite() {
+      if (unlocked) return;
+      unlocked = true;
+      dragging = false;
+
+      if (raf) {
+        cancelAnimationFrame(raf);
+        raf = null;
+      }
+
+      gate.classList.remove('dragging');
+      gate.classList.add('leaving');
+      gate.style.transform = 'translate3d(0,-100%,0)';
+
+      document.body.classList.remove('locked');
+      if (site) site.removeAttribute('aria-hidden');
+
+      window.scrollTo(0, 0);
+
+      setTimeout(function () {
+        gate.style.display = 'none';
+        gate.setAttribute('aria-hidden', 'true');
+      }, reduced ? 20 : 650);
+    }
+
+    gate.addEventListener('pointerdown', onDown);
+    gate.addEventListener('pointermove', onMove);
+    gate.addEventListener('pointerup', function () { onUp(false); });
+    gate.addEventListener('pointercancel', function () { onUp(true); });
+
+    if (btn) btn.addEventListener('click', unlockSite);
+
+    window.addEventListener('wheel', function (e) {
+      if (!unlocked && e.deltaY > 24) unlockSite();
+    }, { passive: true });
+
+    window.addEventListener('keydown', function (e) {
+      if (!unlocked && (e.key === 'Enter' || e.key === ' ')) {
+        e.preventDefault();
+        unlockSite();
+      }
+    });
+  })();
+
+  /* ================= 3D PHOTO TILT ================= */
+  (function () {
+    var visual = document.getElementById('heroVisual');
+    var stage  = document.getElementById('avatarStage');
+
+    if (!visual || !stage) return;
+
+    var canTilt =
+      window.matchMedia('(hover: hover) and (pointer: fine)').matches &&
+      !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if (!canTilt) return;
+
+    var tx = 0, ty = 0, cx = 0, cy = 0, running = false;
+
+    function frame() {
+      cx += (tx - cx) * 0.12;
+      cy += (ty - cy) * 0.12;
+
+      stage.style.transform =
+        'rotateX(' + cy.toFixed(2) + 'deg) rotateY(' + cx.toFixed(2) + 'deg)';
+
+      if (Math.abs(tx - cx) < 0.05 && Math.abs(ty - cy) < 0.05) {
+        cx = tx;
+        cy = ty;
+        running = false;
+        return;
+      }
+
+      requestAnimationFrame(frame);
+    }
+
+    function setTarget(x, y) {
+      tx = x;
+      ty = y;
+      if (!running) {
+        running = true;
+        requestAnimationFrame(frame);
+      }
+    }
+
+    visual.addEventListener('pointermove', function (e) {
+      var rect = visual.getBoundingClientRect();
+      var nx = (e.clientX - rect.left) / rect.width - 0.5;
+      var ny = (e.clientY - rect.top) / rect.height - 0.5;
+      setTarget(nx * 14, -ny * 10);
+    });
+
+    visual.addEventListener('pointerleave', function () {
+      setTarget(0, 0);
+    });
+  })();
+
+  /* ================= CARD 3D TILT + GOLD GLOW ================= */
+  (function () {
+    var cards = document.querySelectorAll('.card');
+    var canTilt =
+      window.matchMedia('(hover: hover) and (pointer: fine)').matches &&
+      !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    cards.forEach(function (card) {
+      card.addEventListener('pointermove', function (e) {
+        var rect = card.getBoundingClientRect();
+        var x = e.clientX - rect.left;
+        var y = e.clientY - rect.top;
+        card.style.setProperty('--mx', (x / rect.width * 100) + '%');
+        card.style.setProperty('--my', (y / rect.height * 100) + '%');
+
+        if (canTilt) {
+          var rx = ((y / rect.height) - 0.5) * -8;
+          var ry = ((x / rect.width) - 0.5) * 8;
+          card.style.transform =
+            'translateY(-8px) rotateX(' + rx.toFixed(2) + 'deg) rotateY(' + ry.toFixed(2) + 'deg)';
+        }
+      });
+
+      card.addEventListener('pointerleave', function () {
+        card.style.transform = '';
+        card.style.removeProperty('--mx');
+        card.style.removeProperty('--my');
+      });
+    });
+  })();
+
+  /* ================= SCROLL REVEAL ================= */
+  (function () {
+    var items = document.querySelectorAll('.reveal');
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if (!('IntersectionObserver' in window) || reduced) {
+      items.forEach(function (el) { el.classList.add('in'); });
+      return;
+    }
+
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+
+    items.forEach(function (el) { io.observe(el); });
+  })();
+</script>
+
+</body>
+</html>
