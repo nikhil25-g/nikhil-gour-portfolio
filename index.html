@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nikhil Gour | Portfolio</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a30;--text:#edf2ff;--muted:#aab5ce;--accent:#72e0c1;--line:#26324d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#1b3150 0,transparent 34%),var(--bg);color:var(--text);font-family:Segoe UI,Arial,sans-serif;line-height:1.6}
+.wrap{width:min(1080px,90%);margin:auto}header{position:sticky;top:0;background:#0b1020ee;border-bottom:1px solid var(--line);z-index:2}
+nav{height:65px;display:flex;align-items:center;justify-content:space-between}nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:14px}
+.brand{font-weight:800;color:var(--text);font-size:19px}.brand span,h1 span{color:var(--accent)}
+.hero{min-height:78vh;display:grid;grid-template-columns:1.4fr .6fr;gap:40px;align-items:center;padding:65px 0}
+.eyebrow,.meta{color:var(--accent);font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.05;margin:14px 0}h2{font-size:30px;margin:0 0 20px}
+p{color:var(--muted)}.hero p{font-size:18px;max-width:650px}
+.profile-photo{width:min(100%,300px);aspect-ratio:1/1;object-fit:cover;object-position:center 28%;border-radius:50%;border:4px solid var(--accent);box-shadow:0 18px 55px #0008}
+.photo-wrap{display:flex;justify-content:center}.tag{display:inline-block;border:1px solid var(--line);padding:6px 11px;border-radius:25px;color:var(--muted);font-size:13px;margin:4px}
+.btn{display:inline-block;background:var(--accent);color:#07131a;padding:10px 16px;border-radius:8px;font-weight:700;text-decoration:none;margin:18px 8px 0 0}
+section{padding:55px 0;border-top:1px solid var(--line)}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.card{background:var(--panel);border:1px solid var(--line);padding:20px;border-radius:14px}.card h3{margin:0 0 7px}
+.skills{display:flex;flex-wrap:wrap;gap:9px}.skills span{background:var(--panel);border:1px solid var(--line);padding:8px 12px;border-radius:8px;color:var(--muted)}
+.contact a{display:inline-block;color:var(--accent);margin:5px 18px 5px 0}footer{text-align:center;padding:25px;color:var(--muted);font-size:13px}
+@media(max-width:700px){.hero{grid-template-columns:1fr;text-align:center;padding:50px 0}.photo-wrap{grid-row:1}.profile-photo{width:210px}.grid{grid-template-columns:1fr}nav a{margin-left:9px;font-size:12px}}
+</style></head><body>
+<header><nav class="wrap"><a class="brand" href="#home">NIKHIL<span>.</span></a><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#music">Music</a><a href="#contact">Contact</a></div></nav></header>
+<main><div class="wrap hero" id="home"><div><div class="eyebrow">Student · Developer · Music Artist</div>
+<h1>Hi, I'm<br><span>Nikhil Gour.</span></h1><p>I'm a second-year B.Tech Computer Science and Engineering student, currently in my 3rd semester. I enjoy learning technology, building projects and creating music.</p>
+<span class="tag">B.Tech CSE</span><span class="tag">2nd Year</span><span class="tag">3rd Semester</span><span class="tag">Gwalior, MP</span><br>
+<a class="btn" href="#projects">Explore my work</a><a class="btn" href="#contact">Contact me</a></div>
+<div class="photo-wrap"><img class="profile-photo" src="assets/profile-photo.png" alt="Nikhil Gour profile photo"></div></div>
+<section id="about"><div class="wrap"><h2>About Me</h2><p>I'm pursuing B.Tech in Computer Science and Engineering at Shri Ram College of Engineering and Management, Bamor. I'm developing my programming and web development skills while exploring AI-powered ideas and practical projects.</p>
+<div class="card"><div class="meta">EDUCATION</div><h3>B.Tech — Computer Science &amp; Engineering</h3><p>Shri Ram College of Engineering and Management, Bamor · Second Year · Third Semester</p></div></div></section>
+<section id="skills"><div class="wrap"><h2>Skills &amp; Interests</h2><div class="skills"><span>HTML</span><span>CSS</span><span>JavaScript (Learning)</span><span>Python (Learning)</span><span>C++ (Learning)</span><span>AI &amp; Technology</span><span>Problem Solving</span><span>Creative Writing</span></div></div></section>
+<section id="projects"><div class="wrap"><h2>Projects</h2><div class="grid">
+<div class="card"><div class="meta">AI / PERSONAL PROJECT</div><h3>Jarvis — AI Assistant</h3><p>An experimental AI assistant website exploring conversational AI and a simple web interface.</p></div>
+<div class="card"><div class="meta">WEB DEVELOPMENT</div><h3>MG Furniture Website</h3><p>A furniture website concept with categories such as sofas, bedroom furniture and TV units.</p></div>
+</div></div></section>
+<section id="music"><div class="wrap"><h2>Music &amp; Creative Work</h2><p>My artist name is <strong>Gour</strong>. I write original Hindi, Hinglish and Punjabi-inspired lyrics and explore Sad Melodic Hip-Hop, Rap and Boom Bap.</p><div class="grid">
+<div class="card"><h3>Songwriting</h3><p>Creating original lyrics, hooks, shayari and melodic ideas.</p></div>
+<div class="card"><h3>Music Production</h3><p>Experimenting with beats, vocals and arrangements using BandLab.</p></div>
+<div class="card"><h3>Music Projects</h3><p>Selected works include “Sad” and “Pal Do Pal”.</p></div>
+</div></div></section>
+<section id="contact"><div class="wrap"><h2>Let's Connect</h2><p>Add your real contact links here before publishing.</p><div class="contact"><a href="mailto:your.email@example.com">Email</a><a href="https://www.linkedin.com/">LinkedIn</a><a href="https://github.com/">GitHub</a></div></div></section>
+</main><footer>© 2026 Nikhil Gour · Student Portfolio</footer></body></html>
